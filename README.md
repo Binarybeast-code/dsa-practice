@@ -62,7 +62,7 @@ pytest tests/test_stack.py -v          # one task
 | # | Task | Solved | Re-solve +1d | Re-solve +3d | Key insight |
 |---|------|--------|--------------|--------------|-------------|
 | 1 | Reverse in place | | | | |
-| 2 | Two Sum | | | | |
+| 2 | Two Sum | | | complement = target - num; dict makes lookup O(1); check before store | |
 | 3 | Stack | | | | |
 | 4 | Valid Parentheses | | | | |
 | 5 | Dynamic Array | | | | |

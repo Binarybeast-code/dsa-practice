@@ -9,33 +9,21 @@ repeatedly, and how can I make that search O(1)?")
 
 def two_sum(nums: list[int], target: int) -> list[int]:
 
-    results = []
-    found = bool
+    seen = {}
 
     for i in range(len(nums)):
-        for j  in range(i + 1, len(nums)):
-            if nums[i] + nums[j] == target:
-                found = True
-                break
-               
-                
-        if found == True:
-            results.append(i)
-            results.append(j)
-            break
-                            
+        compliment = target - nums[i]
 
-    return results
+        if compliment in seen:
+            return [seen[compliment], i]
 
+        seen[nums[i]] = i
+
+    return None
 
 
 if __name__ == "__main__":
     assert two_sum([2, 7, 11, 15], 9) == [0, 1]
     assert two_sum([3, 3], 6) == [0, 1]
-    assert two_sum([1, 2, 3, 4], 5) == [1,2]
+    assert two_sum([1, 2, 3, 4], 5) == [1, 2]
     print("all checks passed")
-
-
-
-
-
