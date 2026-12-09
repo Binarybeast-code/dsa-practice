@@ -7,7 +7,7 @@ repeatedly, and how can I make that search O(1)?")
 """
 
 
-def two_sum(nums: list[int], target: int) -> list[int]:
+def two_sum(nums: list[int], target: int) -> list[int] | None:
 
     seen = {}
 
