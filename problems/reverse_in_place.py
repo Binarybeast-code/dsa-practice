@@ -7,18 +7,19 @@ Target: O(n) time, O(1) extra space.
 
 def reverse_in_place(nums: list[int]) -> None:
 
-
-    right = len(nums) - 1
     left  = 0
+    right = len(nums) - 1
+    
     
 
    
-    while right > left:
+    while left < right:
 
         nums[left], nums[right] = nums[right], nums[left]
 
-        right -= 1
         left += 1
+        right -= 1
+        
        
 
 if __name__ == "__main___":
