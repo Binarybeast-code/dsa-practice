@@ -8,4 +8,20 @@ from data_structures.stack import Stack  # noqa: F401
 
 
 def is_valid_parentheses(s: str) -> bool:
-    raise NotImplementedError
+
+    pairs = {")": "(", "]": "[", "}": "{"}
+    stack = Stack()
+
+    for char in s:
+        if char in pairs:
+            if stack.is_empty():
+                return False
+            top = stack.pop()
+
+            if top != pairs[char]:
+                return False
+
+        else:
+            stack.push(char)
+
+    return stack.is_empty()
