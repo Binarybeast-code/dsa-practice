@@ -61,9 +61,9 @@ pytest tests/test_stack.py -v          # one task
 
 | # | Task | Solved | Re-solve +1d | Re-solve +3d | Key insight |
 |---|------|--------|--------------|--------------|-------------|
-| 1 | Reverse in place | | | | |
-| 2 | Two Sum | | | complement = target - num; dict makes lookup O(1); check before store | |
-| 3 | Stack | | | | |
+| 1 | Reverse in place | ✅ 2026-12-09 | ✅ 2026-12-11 | a,b = b, a; tuple swipe makes swipe O(1); track upper and lower index | |
+| 2 | Two Sum | ✅ 2026-12-09 | ✅ 2026-12-11| complement = target - num; dict makes lookup O(1); check before store | |
+| 3 | Stack | | | first ds implemented from scratch: push(), pop(), peek, size()  | |
 | 4 | Valid Parentheses | | | | |
 | 5 | Dynamic Array | | | | |
 | 6 | Singly Linked List | | | | |

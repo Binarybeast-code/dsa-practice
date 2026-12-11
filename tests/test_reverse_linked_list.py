@@ -19,9 +19,7 @@ def to_list(head):
     return out
 
 
-@pytest.mark.parametrize(
-    "values", [[], [1], [1, 2], [1, 2, 3, 4, 5]]
-)
+@pytest.mark.parametrize("values", [[], [1], [1, 2], [1, 2, 3, 4, 5]])
 def test_reverse(values):
     assert to_list(reverse_linked_list(from_list(values))) == values[::-1]
 
